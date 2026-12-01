@@ -1,2 +1,2 @@
 # proprietary_vendor_senteos_i_know_burger
-The Vendor
+The Vendor from android
